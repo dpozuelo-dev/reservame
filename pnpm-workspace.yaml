@@ -1,0 +1,4 @@
+# Paquetes del monorepo. `frontend` (Angular) se añadirá en la Fase 3.
+packages:
+  - backend
+  - shared

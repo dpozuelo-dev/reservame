@@ -1,0 +1,40 @@
+# ReservaMe
+
+Aplicación de reservas (citas) sin login público + dashboard de administración con login.
+
+## Stack
+
+| Capa | Tecnología |
+|---|---|
+| Frontend | Angular (standalone + signals) |
+| Backend | Node.js + TypeScript + Fastify + Zod |
+| Base de datos | PostgreSQL 16 |
+| ORM | Drizzle |
+| Gestor de paquetes | pnpm (Node.js 24 vía nvm) |
+
+## Estructura
+
+```
+reservame/
+├── frontend/   # Angular: web pública + dashboard admin (Fase 3)
+├── backend/    # API Node/TypeScript (Fastify)
+├── shared/     # Tipos y esquemas Zod compartidos
+├── docs/       # Documentación del proyecto
+└── docker-compose.yml  # (Fase 1.2)
+```
+
+## Requisitos
+
+- Node.js 24 (`nvm use`)
+- pnpm (vía corepack)
+
+## Puesta en marcha
+
+```bash
+nvm use        # activa Node 24
+pnpm install   # instala dependencias del workspace
+pnpm typecheck # comprueba tipos en todos los paquetes
+pnpm -r test   # ejecuta los tests (a partir de la Fase 1.3)
+```
+
+> Estado y plan detallado: [`docs/plan.md`](docs/plan.md).

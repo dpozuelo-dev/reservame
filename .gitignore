@@ -1,0 +1,31 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+build/
+
+# Entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor / SO
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Angular
+.angular/cache/
+
+# Cobertura de tests
+coverage/
+
+# TypeScript
+*.tsbuildinfo
