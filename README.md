@@ -38,3 +38,14 @@ pnpm -r test   # ejecuta los tests (a partir de la Fase 1.3)
 ```
 
 > Estado y plan detallado: [`docs/plan.md`](docs/plan.md).
+
+## License
+
+Copyright (c) 2026 Daniel Pozuelo.
+All rights reserved.
+
+This repository is publicly available for portfolio
+and educational viewing purposes.
+
+No permission is granted to use, copy, modify,
+or distribute this software.
