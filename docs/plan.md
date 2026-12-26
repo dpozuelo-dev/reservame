@@ -167,8 +167,8 @@ Futuro: `completada`, `no_presentado`.
 - [x] Definición del modelo y decisiones
 - [ ] Fase 1 — Cimientos
   - [x] 1.1 Cimientos del repo
-  - [ ] 1.2 Entorno de desarrollo (Docker)
-  - [ ] 1.3 Backend Fastify + health check
+  - [x] 1.2 Entorno de desarrollo (Docker)
+  - [x] 1.3 Backend Fastify + health check
   - [ ] 1.4 Drizzle + migraciones
   - [ ] 1.5 Seed de ejemplo
 - [ ] Fase 2 — Motor de disponibilidad

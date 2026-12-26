@@ -26,7 +26,7 @@ reservame/
 ## Requisitos
 
 - Node.js 24 (`nvm use`)
-- pnpm (vía corepack)
+- pnpm (standalone)
 
 ## Puesta en marcha
 
@@ -35,6 +35,7 @@ nvm use        # activa Node 24
 pnpm install   # instala dependencias del workspace
 pnpm typecheck # comprueba tipos en todos los paquetes
 pnpm -r test   # ejecuta los tests (a partir de la Fase 1.3)
+pnpm --filter @reservame/backend dev   # arranca la API en http://127.0.0.1:3000 (GET /health)
 ```
 
 > Estado y plan detallado: [`docs/plan.md`](docs/plan.md).
