@@ -245,6 +245,7 @@ If a production issue requires an urgent correction:
 - Never discard uncommitted changes without permission.
 - Check `git status` before committing.
 - Review the diff before creating commits.
+- Never commit until the new files and diff have been reviewed and approved by the user.
 - Do not stage unrelated files.
 - Never commit secrets, credentials or environment files.
 - Do not merge Pull Requests without explicit user approval.
@@ -264,5 +265,6 @@ AI coding agents must:
 8. Explain the intended Git operations before executing them.
 9. Request authorization before pushing, merging or performing destructive operations.
 10. Never bypass GitHub branch protection rules.
+11. Show the new files and the diff, and obtain explicit approval before committing.
 
 When the current repository state conflicts with this workflow, stop and explain the conflict instead of attempting to resolve it automatically.
