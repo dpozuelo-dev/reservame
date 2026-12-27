@@ -29,3 +29,6 @@ coverage/
 
 # TypeScript
 *.tsbuildinfo
+
+# Notas de trabajo (no versionadas)
+working/

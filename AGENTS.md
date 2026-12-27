@@ -238,3 +238,83 @@ When finishing a task, summarize:
 - Why it changed.
 - Tests and checks performed.
 - Any remaining issues or decisions.
+
+
+## 12. Agent Collaboration
+
+### Agent roles
+
+| Agent | Responsibility | Implementation |
+|---|---|---|
+| Mentor | Technical education and learning | No |
+| Plan | Requirements analysis and implementation planning | No |
+| Build | Approved implementation and verification | Yes |
+| Frontend | Frontend architecture and technical review | No |
+| Backend | Backend architecture and technical review | No |
+| Testing | Test strategy and quality review | No |
+
+### Implementation ownership
+
+Build is the only agent authorized to:
+
+- Create, modify or delete project files.
+- Implement features and fixes.
+- Create or modify tests.
+- Execute development and verification commands.
+- Perform authorized Git operations.
+
+All operations remain subject to the project rules and approval requirements.
+
+### Specialist delegation
+
+Plan and Build may consult specialist agents when their expertise adds value.
+
+- Consult Frontend for Angular, UI, accessibility and frontend architecture.
+- Consult Backend for API, database, security and business logic.
+- Consult Testing for test strategy, regression risks and quality review.
+
+Do not delegate every task automatically.
+
+Specialist agents provide recommendations, findings and acceptance criteria.
+They must not implement changes.
+
+Build must evaluate specialist recommendations before applying them.
+
+Specialist recommendations do not override established project decisions or user approval requirements.
+
+### Conflict resolution
+
+When agents disagree:
+
+1. Identify the conflicting recommendations.
+2. Explain the technical trade-offs.
+3. Check established project decisions.
+4. Request user approval when an architectural decision is required.
+
+### Verification
+
+Build is responsible for executing the relevant checks.
+
+Testing may review test implementations and execution results, but must not claim that checks passed without evidence.
+
+### Learning-first approach
+
+Agent collaboration must support the developer's learning process.
+
+Explain important decisions before implementing them.
+
+Do not hide architectural complexity or trade-offs behind automated delegation.
+
+### Consultation and implementation approval
+
+Invoking a specialist agent does not authorize implementation.
+
+When the user invokes Frontend, Backend or Testing:
+
+- Treat the request as consultation only.
+- Return the specialist's findings and recommendations.
+- Do not automatically implement those recommendations.
+- Do not create, modify or delete files.
+- Wait for explicit user approval before implementation.
+
+Only Build may implement approved changes.
